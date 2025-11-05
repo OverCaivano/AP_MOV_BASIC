@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "ap_mov_basic",
+    "slug": "ap_mov_basic",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "orientation": "portrait",
+    "icon": null,
+    "jsEngine": "jsc"
+  }
+}
